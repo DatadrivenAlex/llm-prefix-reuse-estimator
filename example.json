@@ -1,0 +1,33 @@
+{
+  "block_size": 2,
+  "capacity": 6,
+  "requests": [
+    {
+      "model": "local-a",
+      "tokens": [
+        101,
+        102,
+        103,
+        201
+      ]
+    },
+    {
+      "model": "local-a",
+      "tokens": [
+        101,
+        102,
+        103,
+        203
+      ]
+    },
+    {
+      "model": "local-b",
+      "tokens": [
+        101,
+        102,
+        103,
+        203
+      ]
+    }
+  ]
+}
